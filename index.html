@@ -1,18 +1,334 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[IIDB262] 이현지 202420332</title>
-    <link rel="stylesheet" href="./style/reset.css">
-    <link rel="stylesheet" href="./style/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>사랑하기 때문에 — 유재하, 1987 · Interactive Album Archive</title>
+  <meta name="description" content="유재하의 단 한 장의 앨범 〈사랑하기 때문에〉(1987)를 기억·잔상·흐려짐이라는 감각으로 다시 읽는 인터랙티브 앨범 아카이브.">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="사랑하기 때문에 — Interactive Album Archive">
+  <meta property="og:description" content="기억은 흐려지고, 감정은 남는다. 유재하, 1987.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <!-- 프리텐다드 폰트 파일 assets에 넣어둠. 인터넷 없어도 폰트 안 깨짐 -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles/reset.css">
+  <link rel="stylesheet" href="styles/style.css">
 </head>
+
 <body>
-<div class="wrapper flow">
-    <h1>제목은 여기</h1>
-    <h2>소제목은 여기</h2>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam dolorem repellendus explicabo hic ratione unde non, molestiae id repellat quasi sunt dolore, error reiciendis cum asperiores fuga laborum. Repellat, enim.
-    </p>
-</div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- 맨 위 고정바. 첫 화면에선 숨어있다가 스크롤 내리면 나옴 -->
+  <header class="chrome" aria-label="사이트 정보">
+    <a class="chrome__mark" href="#top">YJH<span>—</span>Archive</a>
+    <span class="chrome__mid">사랑하기 때문에 · 1987</span>
+    <!-- 지금 보는 섹션 이름 표시. 6개를 한 자리에 겹쳐놓고 해당 섹션 볼 때만 하나씩 보이게 함 -->
+    <span class="chrome__index">
+      <span class="idx idx--stage">01 — 기억의 잔상</span>
+      <span class="idx idx--versions">02 — 판본들</span>
+      <span class="idx idx--tracks">03 — 수록곡</span>
+      <span class="idx idx--notes">04 — 기록</span>
+      <span class="idx idx--coda">05 — 맺음</span>
+      <span class="idx idx--colophon">06 — 콜로폰</span>
+    </span>
+  </header>
+
+  <main id="top">
+
+    <!-- 첫 화면. 로고랑 이름만 있음. 스크롤하면 정보 나왔다가 로고 흐려지면서 화면 어두워짐 -->
+    <section class="stage" id="stage" aria-label="기억의 잔상">
+      <div class="stage__pin" id="pin">
+
+        <div class="scene memory" id="memory">
+
+          <!-- 로고 위에 나오는 앨범 정보 (스크롤해야 보임) -->
+          <ul class="detail detail--top" aria-label="앨범 정보">
+            <li>No. 01</li>
+            <li><em>Because I Love You</em></li>
+            <li>1987. 08. 20</li>
+            <li>서울음반 Seoul Records</li>
+          </ul>
+
+          <div class="logo-wrap">
+            <h1 class="logo">
+              <span class="visually-hidden">사랑하기 때문에</span>
+
+              <!-- 로고가 손글씨처럼 왼쪽부터 써지는 부분. 마스크 안의 굵은 선이 그려지는 만큼만 로고가 보이는 원리 -->
+              <span class="logo__sharp" aria-hidden="true">
+                <svg class="logo__svg" viewBox="0 0 934 603" xmlns="http://www.w3.org/2000/svg">
+                  <defs>
+                    <linearGradient id="logoGradient" x1="0" y1="603" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+                      <stop offset="0" stop-color="#C47A28"/>
+                      <stop offset=".28" stop-color="#C0354B"/>
+                      <stop offset=".48" stop-color="#B11661"/>
+                      <stop offset=".75" stop-color="#0787B8"/>
+                      <stop offset="1" stop-color="#00508B"/>
+                    </linearGradient>
+                    <mask id="writeMask" maskUnits="userSpaceOnUse" x="-120" y="-120" width="1174" height="843">
+                      <path class="logo__pen" id="logoPen" style="--len: 13409"
+                            d="M-70 211L0 211L0 579L30 616L30 122L60 65L60 616L90 568L90 30L120 29L120 584L150 612L150 9L180 -14L180 612L210 523L210 -14L240 10L240 563L270 566L270 91L300 86L300 566L330 497L330 89L360 98L360 496L390 482L390 98L420 100L420 482L450 451L450 187L480 125L480 475L510 475L510 126L540 155L540 408L570 384L570 144L600 125L600 358L630 358L630 104L660 103L660 429L690 429L690 108L720 80L720 372L750 366L750 79L780 81L780 336L810 326L810 120L840 110L840 350L870 396L870 91L900 91L900 396L930 389L930 280L1000 280"
+                            fill="none" stroke="#fff" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+                    </mask>
+                  </defs>
+                  <path d="M699.663 356.536L719.749 358.929L726.444 354.143L749.878 308.679L763.269 323.036L773.312 323.036L786.703 313.464L810.136 277.571L816.832 248.857L833.57 220.143L843.613 241.679L863.699 186.643L867.047 212.964L860.351 263.214L860.351 325.429L867.047 375.679L873.742 382.857L890.48 380.464L907.219 337.393L913.914 332.607L920.609 337.393L927.305 373.286L934 375.679L934 308.679L927.305 294.321L913.914 299.107L893.828 339.786L887.133 344.571L880.437 337.393L887.133 241.679L883.785 234.5L893.828 198.607L893.828 114.857L887.133 105.286L880.437 105.286L863.699 131.607L853.656 124.429L840.265 129.214L830.222 150.75L816.832 145.964L803.441 153.143L796.746 134L786.703 136.393L759.921 227.321L746.53 256.036L746.53 268L739.835 272.786L726.444 308.679L719.749 313.464L713.054 311.071L716.401 251.25L703.011 260.821L692.968 306.286L692.968 344.571L699.663 356.536ZM780.007 294.321L773.312 289.536L776.659 239.286L800.093 193.821L810.136 191.429L813.484 220.143L806.789 253.643L793.398 279.964L780.007 294.321ZM40.1721 600.607L53.5627 603L60.2581 598.214L63.6058 586.25L46.8674 488.143L40.172 339.786L53.5627 260.821L70.3011 232.107L76.9964 236.893L70.3011 275.179L70.3011 411.571L83.6918 504.893L107.125 555.143L117.168 550.357L120.516 514.464L127.211 514.464L143.95 579.071L157.341 595.821L167.384 598.214L174.079 595.821L174.079 579.071L147.298 490.536L140.602 449.857L133.907 323.036L137.254 306.286L147.298 306.286L153.993 296.714L157.341 263.214L174.079 217.75L180.774 212.964L187.47 220.143L170.731 318.25L170.731 349.357L153.993 416.357L150.645 464.214L157.341 473.786L164.036 469L167.384 471.393L174.079 504.893L180.774 509.679L190.817 509.679L197.513 504.893L207.556 433.107L214.251 416.357L227.642 480.964L244.38 528.821L264.466 552.75L277.857 552.75L287.9 547.964L297.943 526.429L301.29 449.857L307.986 449.857L318.029 471.393L334.767 483.357L344.81 480.964L354.853 473.786L361.548 457.036L371.591 402L401.72 464.214L408.416 469L421.806 469L425.154 464.214L425.154 445.071L401.72 363.714L411.763 361.321L418.459 354.143L428.502 296.714L448.588 253.643L455.283 256.036L461.979 272.786L451.935 433.107L461.979 437.893L468.674 430.714L488.76 337.393L495.455 344.571L492.108 454.643L502.151 461.821L512.194 442.679L518.889 378.071L532.28 378.071L545.67 358.929L559.061 370.893L569.104 363.714L589.19 296.714L595.885 289.536L602.581 299.107L602.581 318.25L612.624 344.571L622.667 344.571L629.362 256.036L636.057 222.536L646.1 210.571L652.796 234.5L659.491 346.964L679.577 416.357L679.577 385.25L689.62 382.857L682.925 351.75L682.925 282.357L689.62 263.214L726.444 220.143L726.444 263.214L736.487 260.821L743.183 248.857L759.921 181.857L756.573 169.893L746.53 165.107L759.921 134L759.921 95.7143L743.183 93.3215L713.054 119.643L699.663 145.964L682.925 145.964L672.882 157.929L666.186 150.75L662.839 122.036L656.143 117.25L646.1 119.643L632.71 141.179L622.667 177.071L615.971 169.893L612.624 143.571L602.581 138.786L589.19 162.714L579.147 157.929L565.756 174.679L559.061 169.893L549.018 169.893L535.627 177.071L512.194 215.357L505.498 210.571L498.803 153.143L492.108 141.179L478.717 138.786L475.369 169.893L485.412 224.929L482.065 227.321L475.369 222.536L465.326 203.393L455.283 201L441.892 205.786L415.111 253.643L395.025 320.643L388.33 315.857L384.982 241.679L391.677 229.714L408.416 224.929L425.154 145.964L425.154 119.643L421.806 114.857L415.111 114.857L408.416 122.036L398.373 165.107L391.677 172.286L374.939 167.5L381.634 119.643L374.939 112.464L368.244 114.857L358.201 131.607L348.158 239.286L331.419 241.679L318.029 260.821L311.333 263.214L311.333 246.464L341.462 179.464L344.81 155.536L338.115 150.75L331.419 155.536L314.681 198.607L304.638 205.786L301.29 203.393L321.376 148.357L314.681 143.571L301.29 143.571L311.333 105.286L301.29 100.5L287.9 117.25L274.509 160.321L267.814 157.929L267.814 153.143L257.771 150.75L264.466 107.679L254.423 105.286L237.685 138.786L224.294 222.536L217.599 227.321L204.208 220.143L207.556 169.893L197.513 162.714L207.556 148.357L244.38 26.3215L230.989 23.9286L224.294 28.7143L200.86 93.3215L187.47 112.464L184.122 90.9286L200.86 31.1072L200.86 4.78576L187.47 5.28406e-05L177.427 9.57153L157.34 57.4286L117.168 198.607L113.821 464.214L110.473 478.571L103.778 480.964L93.7348 461.821L87.0394 382.857L90.3871 272.786L100.43 184.25L93.7348 179.464L76.9964 186.643L70.3011 181.857L90.3871 129.214L130.559 52.6429L123.864 43.0715L113.821 43.0715L100.43 52.6429L76.9964 86.1429L43.5197 153.143L6.69534 275.179L3.33495e-06 330.214L3.34768 461.821L23.4337 574.286L40.1721 600.607ZM699.663 193.821L696.315 181.857L719.749 145.964L729.792 143.571L733.14 150.75L713.054 184.25L699.663 193.821ZM676.229 275.179L669.534 270.393L672.882 222.536L679.577 224.929L679.577 232.107L696.315 234.5L676.229 275.179ZM562.409 332.607L555.713 318.25L555.713 284.75L562.409 275.179L579.147 210.571L589.19 196.214L595.885 208.179L595.885 244.071L582.495 258.429L572.452 315.857L562.409 332.607ZM525.584 337.393L522.237 325.429L528.932 287.143L549.018 248.857L549.018 289.536L532.28 332.607L525.584 337.393ZM515.541 299.107L508.846 287.143L508.846 253.643L522.237 244.071L525.584 277.571L515.541 299.107ZM331.419 449.857L318.029 421.143L314.681 363.714L328.072 296.714L341.462 272.786L351.505 270.393L364.896 301.5L364.896 342.179L351.505 425.929L344.81 445.071L331.419 449.857ZM267.814 516.857L251.075 490.536L244.38 464.214L247.728 411.571L261.118 397.214L271.161 413.964L277.857 454.643L277.857 497.714L274.509 512.071L267.814 516.857ZM241.032 370.893L234.337 361.321L234.337 289.536L247.728 203.393L254.423 196.214L261.118 210.571L277.857 215.357L277.857 260.821L261.118 294.321L257.771 318.25L267.814 318.25L281.204 299.107L284.552 358.929L281.204 361.321L267.814 351.75L254.423 354.143L241.032 370.893ZM190.817 447.464L184.122 442.679L187.47 409.179L207.556 313.464L210.903 356.536L204.208 368.5L197.513 440.286L190.817 447.464ZM143.95 236.893L140.602 208.179L153.993 148.357L167.384 129.214L174.079 136.393L170.731 169.893L177.427 174.679L164.036 191.429L150.645 232.107L143.95 236.893Z" fill="url(#logoGradient)" fill-rule="evenodd" clip-rule="evenodd" mask="url(#writeMask)"/>
+                </svg>
+              </span>
+
+              <!-- 다 써지면 이 조각 로고로 바뀜. 로고를 세로로 14조각 내서 마우스 올린 조각만 흐려지게 함 -->
+              <span class="logo__slices" aria-hidden="true" style="--n: 14">
+                <span class="slice" style="--i: 0"></span>
+                <span class="slice" style="--i: 1"></span>
+                <span class="slice" style="--i: 2"></span>
+                <span class="slice" style="--i: 3"></span>
+                <span class="slice" style="--i: 4"></span>
+                <span class="slice" style="--i: 5"></span>
+                <span class="slice" style="--i: 6"></span>
+                <span class="slice" style="--i: 7"></span>
+                <span class="slice" style="--i: 8"></span>
+                <span class="slice" style="--i: 9"></span>
+                <span class="slice" style="--i: 10"></span>
+                <span class="slice" style="--i: 11"></span>
+                <span class="slice" style="--i: 12"></span>
+                <span class="slice" style="--i: 13"></span>
+              </span>
+            </h1>
+
+            <!-- 가수 이름. 초판 재킷 느낌으로 굵게 써서 로고 왼쪽 아래에 둠 -->
+            <div class="credit">
+              <p class="artist">유재하</p>
+            </div>
+          </div>
+
+          <!-- 화면 아래 문구랑 스크롤 안내 (이것도 스크롤해야 보임) -->
+          <div class="detail detail--bottom">
+            <p class="detail__caption">기억은 흐려지고, 감정은 남는다.<em>Memory blurs. The feeling stays.</em></p>
+            <p class="detail__meta">LP · Side A / B · 10 Tracks</p>
+            <p class="detail__cue" aria-hidden="true"><span class="cue__line"></span>Scroll</p>
+          </div>
+
+          <!-- 클릭하면 그 자리에서 불씨랑 연기 나오는 부분 -->
+          <span class="puff" id="puff" aria-hidden="true">
+            <span class="puff__ember"></span>
+            <span class="puff__smoke"></span><span class="puff__smoke"></span><span class="puff__smoke"></span>
+            <span class="puff__smoke"></span><span class="puff__smoke"></span>
+          </span>
+        </div>
+
+        <div class="dusk" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- 두번째 화면: 판본들. LP 가게에서 판 고르는 느낌으로 상자에 꽂힌 재킷이 한장씩 나와서 펼쳐짐 -->
+    <section class="versions" id="versions" aria-labelledby="versionsTitle">
+      <div class="versions__pin">
+        <header class="versions__head">
+          <p class="label">02 — Versions</p>
+          <h2 class="versions__title" id="versionsTitle">같은 노래, 네 번의 얼굴</h2>
+        </header>
+
+        <div class="crate" id="crate">
+          <div class="crate__stage">
+            <!-- style에 있는 숫자(i)는 몇번째 판인지. 재킷 안에 라디오 버튼 숨겨놔서 재킷 누르면 그 판 선택됨 (js 없이) -->
+            <label class="record" style="--i: 0; --label: #c0354b" data-disc="lp">
+              <input class="visually-hidden" type="radio" name="edition" aria-describedby="edition1">
+              <span class="sleeve">
+                <span class="disc" aria-hidden="true"></span>
+                <img class="cover" src="assets/images/covers/01-1987-original-lp.jpg" alt="1987년 초판 LP 재킷: 흰 바탕에 붉은색에서 푸른색으로 번지는 연기 같은 제목 글씨, 아래에 '유재하'와 담배꽁초" width="320" height="320">
+              </span>
+            </label>
+            <label class="record" style="--i: 1; --label: #d9cfb8" data-disc="lp">
+              <input class="visually-hidden" type="radio" name="edition" aria-describedby="edition2">
+              <span class="sleeve">
+                <span class="disc" aria-hidden="true"></span>
+                <img class="cover" src="assets/images/covers/02-1987-reissue-lp.jpg" alt="1987년 재판 LP 재킷: 거친 벽에 핀으로 꽂힌 흑백 사진과 손글씨 제목" width="400" height="400">
+              </span>
+            </label>
+            <label class="record" style="--i: 2" data-disc="cd">
+              <input class="visually-hidden" type="radio" name="edition" aria-describedby="edition3">
+              <span class="sleeve">
+                <span class="disc" aria-hidden="true"></span>
+                <img class="cover" src="assets/images/covers/03-1988-cd.jpg" alt="1988년 CD 재킷: 푸른색과 노란색의 파스텔로 그린 유재하의 초상" width="500" height="500">
+              </span>
+            </label>
+            <label class="record" style="--i: 3" data-disc="cd">
+              <input class="visually-hidden" type="radio" name="edition" aria-describedby="edition4">
+              <span class="sleeve">
+                <span class="disc" aria-hidden="true"></span>
+                <img class="cover" src="assets/images/covers/04-edition.jpg" alt="크림색 종이 위에 회색 글자로 '사랑하기 때문에 유재하'를 격자처럼 띄어 놓은 재킷" width="579" height="579">
+              </span>
+            </label>
+            <span class="crate__box" aria-hidden="true"><span>YJH — 1987</span></span>
+          </div>
+        </div>
+
+        <!-- 재킷 밑에 나오는 판본 설명. 마우스 올리거나 고른 판 설명만 보임 -->
+        <div class="editions" aria-live="polite">
+          <p class="edition edition--hint"><em class="hint--mouse">재킷 위에 마우스를 올려 판을 꺼내보세요</em><em class="hint--touch">재킷을 탭해 판을 꺼내보세요</em> <span>Pick a record</span></p>
+
+          <article class="edition" id="edition1">
+            <p class="edition__no">01 / 04</p>
+            <h3 class="edition__title">1987 Original LP <span>초판</span></h3>
+            <dl class="edition__facts">
+              <div><dt>Year</dt><dd>1987. 08. 20</dd></div>
+              <div><dt>Format</dt><dd>LP · 10곡</dd></div>
+              <div><dt>Label</dt><dd>서울음반</dd></div>
+            </dl>
+            <p class="edition__note">흰 바탕 위에 담배 연기로 쓴 제목. 아래에는 이름 세 글자와 흩어진 담배꽁초가 놓였다.</p>
+          </article>
+
+          <article class="edition" id="edition2">
+            <p class="edition__no">02 / 04</p>
+            <h3 class="edition__title">1987 Reissue LP <span>재판</span></h3>
+            <dl class="edition__facts">
+              <div><dt>Year</dt><dd>1987</dd></div>
+              <div><dt>Format</dt><dd>LP</dd></div>
+              <div><dt>Label</dt><dd>서울음반</dd></div>
+            </dl>
+            <p class="edition__note">같은 해 다시 찍은 판. 벽에 꽂힌 흑백 사진과 손글씨 제목, ‘87. 夏’. 수록곡 순서가 바뀌었고, 2014년 한정 재발매 LP도 이 표지를 썼다.</p>
+          </article>
+
+          <article class="edition" id="edition3">
+            <p class="edition__no">03 / 04</p>
+            <h3 class="edition__title">1988 Compact Disc <span>CD</span></h3>
+            <dl class="edition__facts">
+              <div><dt>Year</dt><dd>1988</dd></div>
+              <div><dt>Format</dt><dd>CD · SRCR-3003</dd></div>
+              <div><dt>Label</dt><dd>서울음반</dd></div>
+            </dl>
+            <p class="edition__note">CD로 옮겨지며 얼굴이 바뀌었다. 화가 서도호의 파스텔 초상과 손글씨 제목.</p>
+          </article>
+
+          <!-- 4번 판본은 언제 나온건지 아직 못 찾아서 비워둠. 찾으면 채우기 -->
+          <article class="edition" id="edition4">
+            <p class="edition__no">04 / 04</p>
+            <h3 class="edition__title">Text Edition <span>판본 정보 확인 필요</span></h3>
+            <dl class="edition__facts">
+              <div><dt>Year</dt><dd>—</dd></div>
+              <div><dt>Format</dt><dd>—</dd></div>
+              <div><dt>Label</dt><dd>—</dd></div>
+            </dl>
+            <p class="edition__note">크림색 종이에 회색 글자를 격자처럼 띄워 놓았다. 사진도 그림도 없이 글자만 남은 표지.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 세번째 화면: 수록곡 -->
+    <section class="tracks wrapper" id="tracks" aria-labelledby="tracksTitle">
+      <header class="section-head" data-reveal>
+        <span class="section-head__no">03</span>
+        <h2 class="section-head__title" id="tracksTitle">Index <span>수록곡</span></h2>
+        <p class="section-head__note">1987 Original LP · Seoul Records</p>
+      </header>
+
+      <div class="sides">
+        <div class="side">
+          <p class="side__label" data-reveal>Side A</p>
+          <ol class="tracklist">
+            <li class="track" data-reveal><span class="track__no">A1</span><span class="track__name">우리들의 사랑<em>Our Love</em></span><span class="track__time">4:31</span></li>
+            <li class="track" data-reveal><span class="track__no">A2</span><span class="track__name">그대 내 품에<em>You in My Arms</em></span><span class="track__time">5:53</span></li>
+            <li class="track" data-reveal><span class="track__no">A3</span><span class="track__name">텅 빈 오늘밤<em>Empty Tonight</em></span><span class="track__time">4:55</span></li>
+            <li class="track" data-reveal><span class="track__no">A4</span><span class="track__name">내 마음에 비친 내 모습<em>My Image Reflected in My Heart</em></span><span class="track__time">4:48</span></li>
+            <li class="track" data-reveal><span class="track__no">A5</span><span class="track__name">경음악<em>Minuet — instrumental</em></span><span class="track__time">2:39</span></li>
+          </ol>
+        </div>
+        <div class="side">
+          <p class="side__label" data-reveal>Side B</p>
+          <ol class="tracklist">
+            <li class="track" data-reveal><span class="track__no">B1</span><span class="track__name">가리워진 길<em>Hidden Road</em></span><span class="track__time">3:16</span></li>
+            <li class="track" data-reveal><span class="track__no">B2</span><span class="track__name">지난 날<em>Past Days</em></span><span class="track__time">5:00</span></li>
+            <li class="track" data-reveal><span class="track__no">B3</span><span class="track__name">우울한 편지<em>Gloomy Letter</em></span><span class="track__time">5:04</span></li>
+            <li class="track track--title" data-reveal><span class="track__no">B4</span><span class="track__name">사랑하기 때문에<em>Because I Love You — title track</em></span><span class="track__time">6:15</span></li>
+            <li class="track track--faded" data-reveal><span class="track__no">B5</span><span class="track__name"><s>정화의 노래</s><em>Song of Purity — 이후 판에서 삭제됨</em></span><span class="track__time">—</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 네번째 화면: 앨범 나오고 나서 있었던 일들 -->
+    <section class="notes wrapper" id="notes" aria-labelledby="notesTitle">
+      <header class="section-head" data-reveal>
+        <span class="section-head__no">04</span>
+        <h2 class="section-head__title" id="notesTitle">Afterimage <span>잔상의 기록</span></h2>
+        <p class="section-head__note">Notes on a single record</p>
+      </header>
+
+      <div class="notes__body">
+        <p class="notes__year" data-reveal aria-hidden="true">1987</p>
+        <ol class="timeline">
+          <li data-reveal>
+            <time>1986. 12 — 1987. 03</time>
+            <p>서울 이촌동의 서울스튜디오에서 녹음되었다. 유재하는 작사·작곡·편곡과 프로듀싱을 직접 맡았고, 스튜디오 비용 800만 원도 스스로 마련했다.</p>
+          </li>
+          <li data-reveal>
+            <time>1987. 08. 20</time>
+            <p>서울음반에서 발매. 앞뒤 면 합쳐 열 곡이 실렸다. 발매 직후의 반응은 조용했고, 대중매체도 이 낯선 노래들을 어떻게 소개해야 할지 몰랐다.</p>
+          </li>
+          <li data-reveal>
+            <time>1987. 11. 01</time>
+            <p>유재하는 스물다섯의 나이에 교통사고로 세상을 떠났다. 앨범이 나온 지 석 달이 채 지나지 않은 때였다. 그 뒤로 노래들은 천천히, 그러나 멈추지 않고 사람들에게 닿았다.</p>
+          </li>
+          <li data-reveal>
+            <time>2018</time>
+            <p>평론가와 음악 관계자들이 꼽은 ‘한국 대중음악 명반 100’에서 1위에 올랐다. 단 한 장의 앨범이 한 장르의 출발점으로 기억된다.</p>
+          </li>
+          <li data-reveal>
+            <time>On the smoke</time>
+            <p>초판 LP의 재킷은 흰 바탕 위에 담배 연기로 쓴 제목이었다. 이 사이트의 첫 화면에서 로고가 손으로 쓰이고, 마우스가 지나가면 연기처럼 흩어지는 것은 그 이미지에 대한 오마주다.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 마지막에 제목 다시 선명해지는 부분 -->
+    <section class="coda" aria-label="맺음">
+      <p class="coda__title" data-reveal>사랑하기 때문에</p>
+      <p class="coda__line" data-reveal>사라지지 않는 것들에 대하여</p>
+    </section>
+
+    <!-- 맨 밑: 이미지, 폰트, 자료 출처 -->
+    <footer class="colophon" id="colophon">
+      <div class="colophon__grid">
+        <div data-reveal>
+          <h3>Image</h3>
+          <p>앨범 재킷은 각 판본의 공식 재킷이며, 모든 권리는 원 권리자에게 있습니다. 수업 과제를 위한 비상업적 용도로만 사용했습니다. 제목 로고는 초판 재킷의 연기 글씨에서 출발해 새로 그린 타입 로고입니다.</p>
+        </div>
+        <div data-reveal>
+          <h3>Typeface</h3>
+          <p>Pretendard (길형진) — SIL Open Font License 1.1, 프로젝트 안에 포함.</p>
+        </div>
+        <div data-reveal>
+          <h3>Sources</h3>
+          <p><a href="https://en.wikipedia.org/wiki/Because_I_Love_You_(album)" target="_blank" rel="noopener">Wikipedia — Because I Love You (album)</a><br>
+             <a href="https://lareviewofbooks.org/blog/the-korea-blog/yoo-jae-k-pop-masterpiece-love-30-years-untimely-death/" target="_blank" rel="noopener">LA Review of Books — Colin Marshall, 2017</a><br>
+             <a href="https://www.gqkorea.co.kr/2014/03/05/%EB%8F%8C%EA%B3%A0-%EB%8F%8C%EA%B3%A0-%EB%8F%8C%EA%B3%A0" target="_blank" rel="noopener">GQ Korea, 2014</a></p>
+        </div>
+        <div data-reveal>
+          <h3>Note</h3>
+          <p>비상업적 학생 프로젝트입니다. 앨범과 수록곡에 대한 모든 권리는 각 권리자에게 있습니다.</p>
+        </div>
+      </div>
+      <p class="colophon__end"><span>Interactive Album Archive — No. 01</span><a href="#top">처음으로 ↑</a></p>
+    </footer>
+  </main>
+
+  <!-- 클릭 위치는 CSS로는 알 수가 없어서 여기만 js로 위치를 CSS에 넘겨줌. 연기 올라가는 건 전부 CSS에서 함 -->
+  <script>
+    const scene = document.querySelector('#memory');
+    const puff = document.querySelector('#puff');
+
+    scene.addEventListener('pointerdown', (e) => {
+      const box = scene.getBoundingClientRect();
+      const x = e.clientX, y = e.clientY;
+      puff.style.setProperty('--x', (x - box.left) + 'px');
+      puff.style.setProperty('--y', (y - box.top) + 'px');
+      puff.classList.remove('is-on');
+      void puff.offsetWidth; // 이 줄 없으면 연속으로 클릭할 때 연기 애니메이션이 다시 시작 안 됨
+      puff.classList.add('is-on');
+    });
+  </script>
 </body>
 </html>
